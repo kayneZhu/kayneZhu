@@ -8,7 +8,7 @@ I did my master's at UCLA and my undergrad at Shanghai Jiao Tong University.
 **What I work on**
 - Reinforcement Learning for LLM Reasoning & Post-Training
 - Self-Improving and Continual-Learning Agents
-- Reliable AI Agents for Software Engineering
+- Reliable AI Agents for Software / Hardware Engineering
 - Evaluation, Monitoring & Oversight of AI Systems
 
 **Recent work**
