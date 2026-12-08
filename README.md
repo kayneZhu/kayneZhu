@@ -12,6 +12,7 @@ I did my master's at UCLA and my undergrad at Shanghai Jiao Tong University.
 - Evaluation, Monitoring & Oversight of AI Systems
 
 **Recent work**
+- We just open sourced OpenPE, an AI-native design studio for power electronics in which LLM agents edit native schematics and PCBs through scoped EDA tools. [Check it out](https://open-power-electronics.github.io/)!
 - *Unlocking the Unsolvable: Teacher-Guided Curriculum for Data-Efficient RLVR*, Findings of EMNLP 2026 · [Paper](https://aclanthology.org/2026.findings-emnlp.931/) · [arXiv](https://arxiv.org/abs/2609.13997)
 - *A Physics-Guided Learning Framework for Accurate and Generalizable EDFA Gain Spectrum Modeling with FourierKAN*, Journal of Lightwave Technology 2026 (invited, OFC 2026 ML Challenge 1st Place) · [Paper](https://ieeexplore.ieee.org/document/11797531)
 
